@@ -1,0 +1,1 @@
+The default language during installation is usually English. Please go to the Configuration > Languages page to configure additional languages. Drupal is available in several languages from across the world and the final list of the languages is available at https://localize.drupal.org/translate/languages 
