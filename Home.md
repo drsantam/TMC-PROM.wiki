@@ -1,0 +1,4 @@
+This wiki has the documentation for the installation and configuration of the PROM website. The goals of the project are to use an flexible, open source and free content management system with robust security, access control and multi-lingual capablities to create a system which allows healthcare workers to collect and view patient reported outcomes. 
+The motivation and the basic principles underlying the project are documented in the following paper:
+
+> Chakraborty S, Mallick I, Bhattacharyya T, Singh MA, Achari RB, Chatterjee S. Development and user experience testing of an electronic system for routine collection and use of electronic patient-reported outcome measures. Health Technol 2022. https://doi.org/10.1007/s12553-022-00647-w.
