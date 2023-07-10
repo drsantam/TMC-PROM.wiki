@@ -5,3 +5,4 @@ The following page contains a list of pages where configuration of the various a
 * [[Super Login Configuration | Super-Login-Configuration]]
 * [[Account Setting Configuration | Account-Setting-Configuration]]
 * [[Date Time Format Configuration | Date-Time-Format-Configuration]]
+* [[Permission Configuration | Permission-Configuration]]
