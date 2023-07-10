@@ -30,12 +30,12 @@ In order to simplify installation, the project has been created to use Docker to
 * Views exposed filter blocks: 'drupal/views_exposed_filter_blocks:^1.3' # Allows views exposed filters to be placed in blocks in layout manager
 4. All modules will be available under web > modules > contrib subdirectory. 
 5. Ensure the .env file is present with the following environment variables during docker-compose up command:
-MYSQL_ROOT_PASSWORD
-MYSQL_DATABASE
-MYSQL_USER
-MYSQL_PASSWORD
-DRUPAL_DATABASE_USER
-DRUPAL_DATABASE_PASSWORD
-DRUPAL_DATABASE_NAME
+* MYSQL_ROOT_PASSWORD
+* MYSQL_DATABASE
+* MYSQL_USER
+* MYSQL_PASSWORD
+* DRUPAL_DATABASE_USER
+* DRUPAL_DATABASE_PASSWORD
+* DRUPAL_DATABASE_NAME
 6. This will bring up the website on the port 8086 as defined in docker compose file. Note in CHAVI a reverse proxy is used to point the user typing the url prom.chavi.ai to the 8086 port. 
 7. Please complete site installation by navigating to the URL - in this case prom.chavi.ai. Please note that the host name of the drupal database should be changed from localhost to prom_db in the advanced setting during the installation step. Rest of the values should match the environment variable. Complete the installation by creating an administrator account with relevant password, site name, site email address and choose to get updates on the available updates. 
