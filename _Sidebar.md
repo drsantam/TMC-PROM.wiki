@@ -1,4 +1,4 @@
 ## Table of Contents 
 
-[[Home]]
-[[Installation]]
+- [[Home]]
+- [[Installation]]
