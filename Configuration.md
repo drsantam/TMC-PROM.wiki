@@ -2,3 +2,4 @@ The following page contains a list of pages where configuration of the various a
 * [[Email Configuration|email configuration]]
 * [[Language Configuration|language configuration]]
 * [[Language Detection Configuration|language detection configuration]]
+* [[Super Login Configuration | super login configuration]]
