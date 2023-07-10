@@ -1,4 +1,4 @@
-The following modules need to be enabled after installation of the website following instructions in the installation page.
+The following modules need to be enabled after installation of the website following instructions in the [installation](https://github.com/drsantam/prom/wiki/Installation) page.
 1. Webform and associated modules
 2. Media and media library
 3. Pathauto
