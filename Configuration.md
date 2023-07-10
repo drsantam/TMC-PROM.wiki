@@ -7,3 +7,4 @@ The following page contains a list of pages where configuration of the various a
 * [[Date Time Format Configuration | Date-Time-Format-Configuration]]
 * [[Create Roles | Create-Roles]]
 * [[Permission Configuration | Permission-Configuration]]
+* [[Profile Configuration | Profile-Configuration]]
