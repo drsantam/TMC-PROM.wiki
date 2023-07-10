@@ -3,4 +3,5 @@
 - [[Home]]
 - [[Installation]]
 - [[Configuration]]
-  - [[Role Creation]]
+  - [[Create Roles]]
+  - [[Super Login Configuration]]
