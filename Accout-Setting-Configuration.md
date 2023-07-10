@@ -1,0 +1,10 @@
+The default account setting of the Drupal website allow users to seek registration. We would like to disallow that such that users cannot attempt to register for the site. This will disallow spam registration requests. 
+
+The following configuration options will need to be altered:
+* Disable personal contact form for new users. 
+* In language settings ensure Enable Translation is selected. 
+* Who can register accounts - Administrators only. 
+* Notification email address - choose the appropriate email address. 
+
+Note that the default email templates are usually good and do not need to be changed. 
+![image](https://github.com/drsantam/prom/assets/10681456/d72e9a97-18df-4271-b4f7-fd71ae65f599)
