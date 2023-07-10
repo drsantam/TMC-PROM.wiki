@@ -1,3 +1,5 @@
+## Settings Tab
+
 The default account setting of the Drupal website allow users to seek registration. We would like to disallow that such that users cannot attempt to register for the site. This will disallow spam registration requests. 
 
 The following configuration options will need to be altered:
@@ -8,3 +10,8 @@ The following configuration options will need to be altered:
 
 Note that the default email templates are usually good and do not need to be changed. 
 ![image](https://github.com/drsantam/prom/assets/10681456/d72e9a97-18df-4271-b4f7-fd71ae65f599)
+
+## Manage Fields Tab
+After than in the Manage Fields Tab delete the user_picture field such that users are unable to upload their pictures. This is a privacy preserving option for patients. 
+
+![image](https://github.com/drsantam/prom/assets/10681456/9af85064-336e-491e-a4c9-f47366e42098)
