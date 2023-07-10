@@ -6,6 +6,6 @@ This contains two fields :
 * Medical Record Number 
 * Patient name
 
-This profile type is included in User registration page and allowed roles is set to Patient. We allow a single profile type for each patient. See [[Permissions Configuration | Permissions-Configuration ]] for configured permissions. 
+This profile type is included in User registration page and allowed roles is set to Patient. We allow a single profile type for each patient. See [[Permission Configuration | Permission-Configuration ]] for configured permissions. 
 
 ![image](https://github.com/drsantam/prom/assets/10681456/859203d8-ff3f-44a4-b6f8-523c6b217c71)
