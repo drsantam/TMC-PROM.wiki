@@ -16,4 +16,23 @@ Healthcare workers and Coordinators can create and edit translations. However th
 This section allows setting up of permission to allow users to use various text formats. In this area, Anonymous users are allowed the restricted HTML format only. Rest can use the Basic HTML and Webform (default) text formats. 
 
 # Media
-Creating, editing and deleting media can be done by coordinators. 
+Creating, editing and deleting media can be done by coordinators. However they can only edit or delete their own media. View media permission is given to all users. 
+
+# Node
+View published content permission is provided. 
+
+# Profiles
+View own profile permission is provided to Patient, coordinator and healthcare workers. However, only coordinators and healtcare workers can view any profiles. 
+
+# Role delegation
+
+Note that healthcare worker role can be assigned by coordinators whilst patient roles can be assigned by both healthcare workers and coordinators. 
+
+# Search 
+Only authenticated users can use search functionality. 
+
+# User 
+View user information permission is given to Coordinator and Healthcare workers. 
+
+# Webform 
+Coordinators can access the webform overview and webform help pages. They can also create webform and edit / delete their own webforms. Patients can view their own webform submission. 
