@@ -3,4 +3,4 @@ The following page contains a list of pages where configuration of the various a
 * [[Language Configuration|Language-Configuration]]
 * [[Language Detection Configuration|Language-Detection-Configuration]]
 * [[Super Login Configuration | Super-Login-Configuration]]
-* [[Account Settings Configuration | Account-Settings-Configuration]]
+* [[Account Setting Configuration | Account-Setting-Configuration]]
