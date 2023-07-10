@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [[Enabling Modules]]
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
