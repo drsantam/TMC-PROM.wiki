@@ -17,5 +17,6 @@ The following modules need to be enabled after installation of the website follo
 16. Views reference field
 17. Clientside validation
 18. Permissions by term
+19. Views Bulk Operation
 
 Note that the above contributed modules are already installed in the module directory and should be enabled using the site administration (/admin/modules) modules page on the website. 
