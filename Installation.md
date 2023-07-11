@@ -30,6 +30,7 @@ In order to simplify installation, the project has been created to use Docker to
 * Views exposed filter blocks: 'drupal/views_exposed_filter_blocks:^1.3' # Allows views exposed filters to be placed in blocks in layout manager
 * Permissions by term : 'drupal/permissions_by_term:^3.1' # Allow an alternative permission system
 * Clientside validation : 'drupal/clientside_validation:^4.0' # Allow webform cards to work
+* Views Bulk Operations: 'drupal/views_bulk_operations:^4.2' # Allow bulk operations on view results. 
 4. All modules will be available under web > modules > contrib subdirectory. 
 5. Ensure the .env file is present with the following environment variables during docker-compose up command:
 * MYSQL_ROOT_PASSWORD
