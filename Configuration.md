@@ -2,6 +2,7 @@ The following page contains a list of pages where configuration of the various a
 ## General Configuration 
 * [[Email Configuration|Email-Configuration]]
 * [[Date Time Format Configuration | Date-Time-Format-Configuration]]
+* [[Enabled Modules | Enabled-Modules]]
 
 ## Multi-lingual capability configuration
 * [[Language Configuration|Language-Configuration]]
