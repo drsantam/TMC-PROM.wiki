@@ -6,25 +6,30 @@ The first component of the system is to create a Vocabulary called Projects whic
 
 For each Project name (or term in drupal lingo) we will provide a general permission to the administrators and Project manager roles such that they can see all the projects that are available. This would enable them to tag users of different roles to different projects. 
 
-Note that as this module is intended to be used for restricting access to webforms we do not need to bother to provide this access to other healtcare workers or the patients. Project managers need this permission such that they can assign the correct Project to the doctors, nurses and coordinators who can then assign these terms only to the patients.
+Note that as this module is intended to be used for restricting access to webforms we do not need to bother to provide this access to other healtcare workers or the patients. Project managers need this permission such that they can assign the correct Project to the doctors, nurses and coordinators who can then assign patients to only those projects. The following diagram explains the concept. 
 
 ```mermaid
 flowchart TD
-    id1(Project Manager)
+    id1[Project Manager]
     id2(Doctor)
     id3(Nurse)
     id4(Coordinator)
-    id5(Patient)
+    id5[Patient]
 
-id1 -->|Assigns Individual Project(s) To| id2
-id1 -->|Assigns Individual Project(s) To| id3
-id1 -->|Assigns Individual Project(s) To| id4
-id2 -->|Puts Patient in Allowed Project| id5
-id3 -->|Puts Patient in Allowed Project| id5
-id4 -->|Puts Patient in Allowed Project| id5
-id1 -->|Puts Patient in Any Project| id5
+id1 -->|"Assigns Individual Project"| id2
+id1 -->|"Assigns Individual Project"| id3
+id1 -->|"Assigns Individual Project"| id4
+id2 -->|"Puts Patient in Allowed Project"| id5
+id3 -->|"Puts Patient in Allowed Project"| id5
+id4 -->|"Puts Patient in Allowed Project"| id5
+id1 -->|"Puts Patient in Any Project"| id5
 
 ```
+To further elaborate:
+1. All Project Managers will have access to all Project Names
+2. Access to Projects will be restricted for Doctors, Nurses and Coordinators. However they can be part of multiple projects. This access will be given by the project managers. 
+3. Patients will be in a single Project and the assignment will be made by doctors, nurses, coordinators or directly by the project manager. 
+
 
 Also there is a possibility to assign users while creating or editing each project in the vocabulary. We will leave this empty as we will be assigning patients to the term via their account page. 
 
