@@ -13,4 +13,5 @@
   - [[Language Configuration]]
   - [[Language Detection Configuration]]
   - [[Permission Configuration]]
+  - [[Enabled Modules]]
 
