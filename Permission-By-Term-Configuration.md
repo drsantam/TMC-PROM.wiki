@@ -6,7 +6,27 @@ The first component of the system is to create a Vocabulary called Projects whic
 
 For each Project name (or term in drupal lingo) we will provide a general permission to the administrators and Project manager roles such that they can see all the projects that are available. This would enable them to tag users of different roles to different projects. 
 
-Note that as this module is intended to be used for restricting access to webforms we do not need to bother to provide this access to other healtcare workers or the patients. Also there is a possibility to assign users while creating or editing each project in the vocabulary. We will leave this empty as we will be assigning patients to the term via their account page. 
+Note that as this module is intended to be used for restricting access to webforms we do not need to bother to provide this access to other healtcare workers or the patients. Project managers need this permission such that they can assign the correct Project to the doctors, nurses and coordinators who can then assign these terms only to the patients.
+
+```mermaid
+flowchart TD
+    id1(Project Manager)
+    id2(Doctor)
+    id3(Nurse)
+    id4(Coordinator)
+    id5(Patient)
+
+id1 -->|Assigns Individual Project(s) To| id2
+id1 -->|Assigns Individual Project(s) To| id3
+id1 -->|Assigns Individual Project(s) To| id4
+id2 -->|Puts Patient in Allowed Project| id5
+id3 -->|Puts Patient in Allowed Project| id5
+id4 -->|Puts Patient in Allowed Project| id5
+id1 -->|Puts Patient in Any Project| id5
+
+```
+
+Also there is a possibility to assign users while creating or editing each project in the vocabulary. We will leave this empty as we will be assigning patients to the term via their account page. 
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/76c3ba51-2ebb-4e4e-9869-b24ce24be3ba)
 
