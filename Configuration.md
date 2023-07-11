@@ -1,10 +1,17 @@
 The following page contains a list of pages where configuration of the various aspects of the website has been detailed. 
+## General Configuration 
 * [[Email Configuration|Email-Configuration]]
+* [[Date Time Format Configuration | Date-Time-Format-Configuration]]
+
+## Multi-lingual capability configuration
 * [[Language Configuration|Language-Configuration]]
 * [[Language Detection Configuration|Language-Detection-Configuration]]
+
+## Account configuration
 * [[Super Login Configuration | Super-Login-Configuration]]
 * [[Account Setting Configuration | Account-Setting-Configuration]]
-* [[Date Time Format Configuration | Date-Time-Format-Configuration]]
+* [[Profile Configuration | Profile-Configuration]]
+
+## Permission System
 * [[Create Roles | Create-Roles]]
 * [[Permission Configuration | Permission-Configuration]]
-* [[Profile Configuration | Profile-Configuration]]
