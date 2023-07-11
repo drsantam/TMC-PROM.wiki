@@ -10,23 +10,20 @@ Only authenticated user can use the site wide contact form. This is done to prev
 
 # Content Translations
 
-Healthcare workers and Coordinators can create and edit translations. However they cannot delete translations. This will provide administrative control over the translations presented on the site. Note that other users are not permitted to translate the content. 
+Doctors, Nurses, Coordinators and Project Managers can create and edit translations. However they cannot delete translations. This will provide administrative control over the translations presented on the site. Note that other users are not permitted to translate the content. 
 
 # Filter 
 This section allows setting up of permission to allow users to use various text formats. In this area, Anonymous users are allowed the restricted HTML format only. Rest can use the Basic HTML and Webform (default) text formats. 
 
 # Media
-Creating, editing and deleting media can be done by coordinators. However they can only edit or delete their own media. View media permission is given to all users. 
+Creating, editing and deleting media can be done by Project Managers. However they can only edit or delete their own media. View media permission is given to all users. 
 
 # Node
-View published content permission is provided. 
-
-# Profiles
-View own profile permission is provided to Patient, coordinator and healthcare workers. However, only coordinators and healtcare workers can view any profiles. 
+View published content permission is provided to all users. Further refinements of permissions will be done by the permission by terms. 
 
 # Role delegation
 
-Note that healthcare worker role can be assigned by coordinators whilst patient roles can be assigned by both healthcare workers and coordinators. 
+Note that coordinator, doctor and nurse roles can be assigned by Project Managers whilst patient roles can be assigned by all of the above. 
 
 # Search 
 Only authenticated users can use search functionality. 
@@ -35,4 +32,4 @@ Only authenticated users can use search functionality.
 View user information permission is given to Coordinator and Healthcare workers. 
 
 # Webform 
-Coordinators can access the webform overview and webform help pages. They can also create webform and edit / delete their own webforms. Patients can view their own webform submission. 
+Project managers, doctors, nurses and coordinators can access the webform overview and webform help pages. Project managers can also create webform and edit / delete their own webforms. Patients can view their own webform submission. Fine grain permissions on the viewing rights for the submissions will be granted seperately at each webform configuration.
