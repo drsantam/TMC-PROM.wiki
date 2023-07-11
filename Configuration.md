@@ -16,3 +16,4 @@ The following page contains a list of pages where configuration of the various a
 ## Permission System
 * [[Create Roles | Create-Roles]]
 * [[Permission Configuration | Permission-Configuration]]
+* [[Permission by Term Configuration | Permission-By-Term-Configuration]]
