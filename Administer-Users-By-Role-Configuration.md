@@ -4,3 +4,15 @@ Go to Configuration > Administer Users by Role Settings page and ensure that the
 
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/4b124400-0011-4979-a639-88ebd376b076)
+
+# Permissions Page
+
+In the permissions page, we setup the fine grained permissions that allow the Project Manager role to assign user accounts to the Doctor, Nurse and Coordinator as well as Patient roles. Similarly, users with the doctor, nurse and coordinator roles can create, edit and cancel accounts for the users with the Patient role. This allows Project Managers to create accounts for the other staff, while the rest of the healthcare staff and project coordinators can then setup Patient accounts. 
+
+
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/6dbdd363-eb46-4d6d-831b-f24e945ea130)
+
+Please note that in order to avoid conflict with the role delegation module, the Assign roles permission is not provided. Additionally we do not allow users to use empty email addresses to register accounts and access the user overview page (as we will create a new user overview page). 
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/ee8a4474-08c2-48d9-ba6a-781f3571fca2)
+
+
