@@ -14,5 +14,6 @@
   - [[Language Detection Configuration]]
   - [[Permission Configuration]]
   - [[Permission By Term Configuration]]
+  - [[Administer Users By Role Configuration]]
   - [[Enabled Modules]]
 
