@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Enabling Modules]]
+- [[Patient Access Configuration Logic]]
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
