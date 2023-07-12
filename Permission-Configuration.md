@@ -33,6 +33,9 @@ Creating, editing and deleting media can be done by Project Managers. However th
 # Node
 View published content permission is provided to all users. Further refinements of permissions will be done by the permission by terms. 
 
+# Permissions by Term
+Project managers are allowed to assign terms on the Node edit page and user edit page. Doctors, nurses and coordinators can assign terms on the user edit page only. Thus project managers can restrict patients to a particular project and also determine which forms should be shown to the patients. Doctors, nurses and coordinators can primarily determine which terms the patient has access to. This ties in with the Administer User by Role permissions noted above. See the [[Permissions-By-Term-Configuration]] page. 
+
 # Role delegation
 
 Note that coordinator, doctor and nurse roles can be assigned by Project Managers whilst patient roles can be assigned by all of the above. 
