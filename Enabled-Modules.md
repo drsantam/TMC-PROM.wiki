@@ -32,7 +32,6 @@
 
 ## Account Management
 * Login And Logout Redirect Per Role
-* Role Delegation
 
 
 ## Access and Permissions
