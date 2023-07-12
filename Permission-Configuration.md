@@ -44,7 +44,7 @@ Note that coordinator, doctor and nurse roles can be assigned by Project Manager
 Only authenticated users can use search functionality. 
 
 # User 
-View user information permission is given to Coordinator and Healthcare workers. 
+View user information permission is given to Project managers, coordinator and healthcare workers. They can also change username. Additionally they can view the users email address. Patients do not have this permission.
 
 # Webform 
-Project managers, doctors, nurses and coordinators can access the webform overview and webform help pages. Project managers can also create webform and edit / delete their own webforms. Patients can view their own webform submission. Fine grain permissions on the viewing rights for the submissions will be granted seperately at each webform configuration.
+Project managers, doctors, nurses and coordinators can access the webform overview and webform help pages. Project managers can also create webform and edit / delete their own webforms. Patients can view their own webform submission. Fine grain permissions on the viewing rights for the submissions will be granted separately at each webform configuration.
