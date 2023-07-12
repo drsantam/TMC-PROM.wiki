@@ -6,7 +6,6 @@ The key goal of this is to ensure that:
 In order to do so we leverage the following modules:
 1. [[Permission by term | Permission-By-Term-Configuration]]
 2. [[Administer Users By Role | Administer-Users-By-Role-Configuration]]
-3. [[Role delegation | Role-Delegation-Module-Configuration]]
 
 The logic is as follows:
 1. The central access control is provided by Permission By Term module which allows us to assign terms - in this case projects to content. We show the questionnaires as content and assign the Project Name to each of them. This is possible as each questionnaire is generally linked to the project. After configuration of the module, users who are in the named project will be only able to see the form. 
