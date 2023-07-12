@@ -16,4 +16,4 @@ For the full content we will display only the form. The body field and the Proje
 We would restrict only Project Managers to create these content type. They can also delete and edit their own created content. 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/6de12efa-48d2-44f2-83f5-4d1a166d429f)
 
-Please see configuration file [here](https://github.com/drsantam/TMC-PROM/blob/96f373b821c93c6f5eca79589d09a76c70b452fa/Configuration%20Files%20/webform-node-configuration.yml)
+Please see configuration file [here](https://github.com/drsantam/TMC-PROM/blob/96f373b821c93c6f5eca79589d09a76c70b452fa/Configuration%20Files%20/webform-node-configuration.yml) and the field configuration file [here](https://github.com/drsantam/TMC-PROM/blob/main/Configuration%20Files%20/field.node.webform.configuration.yaml)
