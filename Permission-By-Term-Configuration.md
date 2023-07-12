@@ -37,9 +37,12 @@ Also there is a possibility to assign users while creating or editing each proje
 
 We also provide permission to the Project Manager to create and edit project names in the vocabulary such that they can create new projects. 
 
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/5c03c528-5f3e-469c-8920-8feaa9176176)
+
 # Permissions by Term Permission Page
 
 In the permissions page, we will configure the roles which can see the term permission form. This form allows users to select the term (in our case the Project name from the Projects vocabulary) for the specific user. 
+
 
 ## Term permission information on user edit page
 We allow the coordinators, doctors, patients and project managers to see the term permission form on the user edit page. This will allow these roles to associate individual projects to patients. Thus when registering patients, these roles can associate the required Project with the Patient. Note that patient does not have access to this permission. 
