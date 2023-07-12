@@ -14,6 +14,7 @@ The following matrix shows how the permissions are organized conceptually
 
 Go to Configuration > Administer Users by Role Settings page and ensure that the roles of patient, coordinator, nurse, and doctor have the "Custom" option selected. Click on Save configuration to save the choices. 
 
+[Configuration File Link](https://github.com/drsantam/TMC-PROM/blob/79877cbbe0bddc30c72ab0c474f11d6c4824bac7/Configuration%20Files%20/administerusersbyrole.settings.yaml)
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/4b124400-0011-4979-a639-88ebd376b076)
 
