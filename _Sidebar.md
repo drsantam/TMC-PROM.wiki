@@ -16,6 +16,5 @@
   - [[Permission Configuration]]
   - [[Permission By Term Configuration]]
   - [[Administer Users By Role Configuration]]
-  - [[Role-Delegation-Module-Configuration]]
   - [[Enabled Modules]]
 
