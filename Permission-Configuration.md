@@ -1,5 +1,16 @@
 In order to ensure site security we will leverage the fine grained access control provided by Drupal. In the following sections the permissions for each role are described. Note that by default administration permissions are restricted to administrators. To access this page please go to Administration > People and then click on the Permissions tab. 
 
+# Administer User by Role
+The following matrix shows the allowed permission for each role. Please see the [[Administer-User-By-Role-Configuration]] Page for more details. 
+| Role | Project Manager | Doctor | Nurse | Coordinator | Patient|
+| --- | --- | --- | --- | --- | --- |
+| Project Manager | None | Create, View, Edit, Cancel | Create, View, Edit, Cancel | Create, View, Edit, Cancel | Create, View, Edit, Cancel |
+| Doctor | None | None | None | None | Create, View, Edit, Cancel |
+| Nurse | None | None | None | None | Create, View, Edit, Cancel |
+| Coordinator | None | None | None | None | Create, View, Edit, Cancel |
+| Patient | None | None | None | None | Create, View, Edit, Cancel |
+
+
 # Comment
 
 None of the roles can post or view comments. Given the nature of the site comments are not needed. 
