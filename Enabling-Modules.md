@@ -8,16 +8,15 @@ The following modules need to be enabled after installation of the website follo
 7. Paragraphs
 8. Masquerade
 9. Login and logout redirect per role
-10. Role delegation
-11. SMTP authentication support
-12. Super login
-13. Views add button
-14. Views conditional
-15. Views exposed filter block
-16. Views reference field
-17. Clientside validation
-18. Permissions by term
-19. Views Bulk Operation
-20. Administer Users by Role
+10. SMTP authentication support
+11. Super login
+12. Views add button
+13. Views conditional
+14. Views exposed filter block
+15. Views reference field
+16. Clientside validation
+17. Permissions by term
+18. Views Bulk Operation
+19. Administer Users by Role
 
 Note that the above contributed modules are already installed in the module directory and should be enabled using the site administration (/admin/modules) modules page on the website. 
