@@ -1,7 +1,7 @@
 In order to ensure site security we will leverage the fine grained access control provided by Drupal. In the following sections the permissions for each role are described. Note that by default administration permissions are restricted to administrators. To access this page please go to Administration > People and then click on the Permissions tab. 
 
 # Administer User by Role
-The following matrix shows the allowed permission for each role. Please see the [[Administer-Users-By-Role-Configuration]] Page for more details. 
+The following matrix shows the allowed permission for each role. Please see the [[Administer Users by Role Configuration|Administer-Users-By-Role-Configuration]] page for more details. 
 | Role | Project Manager | Doctor | Nurse | Coordinator | Patient|
 | --- | --- | --- | --- | --- | --- |
 | Project Manager | None | Create, View, Edit, Cancel | Create, View, Edit, Cancel | Create, View, Edit, Cancel | Create, View, Edit, Cancel |
@@ -34,7 +34,7 @@ Creating, editing and deleting media can be done by Project Managers. However th
 View published content permission is provided to all users. Further refinements of permissions will be done by the permission by terms. 
 
 # Permissions by Term
-Project managers are allowed to assign terms on the Node edit page and user edit page. Doctors, nurses and coordinators can assign terms on the user edit page only. Thus project managers can restrict patients to a particular project and also determine which forms should be shown to the patients. Doctors, nurses and coordinators can primarily determine which terms the patient has access to. This ties in with the Administer User by Role permissions noted above. See the [[Permission-By-Term-Configuration]] page. 
+Project managers are allowed to assign terms on the Node edit page and user edit page. Doctors, nurses and coordinators can assign terms on the user edit page only. Thus project managers can restrict patients to a particular project and also determine which forms should be shown to the patients. Doctors, nurses and coordinators can primarily determine which terms the patient has access to. This ties in with the Administer User by Role permissions noted above. See the [[Permission by term configuration|Permission-By-Term-Configuration]] page. 
 
 # Role delegation
 
