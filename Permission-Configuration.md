@@ -11,6 +11,7 @@ The following matrix shows the allowed permission for each role. Please see the 
 | Patient | None | None | None | None | Create, View, Edit, Cancel |
 
 
+
 # Comment
 
 None of the roles can post or view comments. Given the nature of the site comments are not needed. 
