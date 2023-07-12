@@ -15,3 +15,9 @@ Note that the default email templates are usually good and do not need to be cha
 After than in the Manage Fields Tab delete the user_picture field such that users are unable to upload their pictures. This is a privacy preserving option for patients. 
 
 ![image](https://github.com/drsantam/prom/assets/10681456/9af85064-336e-491e-a4c9-f47366e42098)
+
+## Manage Form Display Tab
+We disable the fields, URL alias, Contact settings, Language code and Timezone from the form as these are not needed for our purposes. 
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/10cc1f21-1234-4f6d-b2c7-044b5abd9e9a)
+
+
