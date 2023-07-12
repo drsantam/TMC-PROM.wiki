@@ -34,8 +34,10 @@
 * Login And Logout Redirect Per Role
 * Role Delegation
 
+
 ## Access and Permissions
 * Permissions by Term
+* Administer user by role
 
 ## Views
 * Views Add Button
