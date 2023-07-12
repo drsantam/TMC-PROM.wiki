@@ -35,6 +35,7 @@ Also there is a possibility to assign users while creating or editing each proje
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/76c3ba51-2ebb-4e4e-9869-b24ce24be3ba)
 
+We also provide permission to the Project Manager to create and edit project names in the vocabulary such that they can create new projects. 
 
 # Permissions by Term Permission Page
 
