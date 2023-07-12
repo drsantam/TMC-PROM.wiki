@@ -17,4 +17,6 @@
   - [[Permission By Term Configuration]]
   - [[Administer Users By Role Configuration]]
   - [[Enabled Modules]]
+- [[Questionnaire Configuration]]
+  - [[Webform Node Configuration]]
 
