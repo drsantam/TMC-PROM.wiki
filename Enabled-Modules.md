@@ -4,6 +4,7 @@
 * Language 
 * Interface Translation
 * Dropdown Language Switcher
+* Translation Management System
 
 ## Page Design
 * Layout Builder
