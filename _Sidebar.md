@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[Enabling Modules]]
 - [[Patient Access Configuration Logic]]
+- [[Multilingual Capability]]
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
