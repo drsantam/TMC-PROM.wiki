@@ -22,7 +22,11 @@ Only authenticated user can use the site wide contact form. This is done to prev
 
 # Content Translations
 
-Doctors, Nurses, Coordinators and Project Managers can create and edit translations. However they cannot delete translations. This will provide administrative control over the translations presented on the site. Note that other users are not permitted to translate the content. 
+Doctors, Nurses, Coordinators and Project Managers can create and edit translations. However they cannot delete translations. This will provide administrative control over the translations presented on the site. Note that other users are not permitted to translate the content.
+
+# Drupal User
+
+Doctors, Nurses, Coordinators and Project managers can provide translation services. Only administrators can administer translation tasks. 
 
 # Filter 
 This section allows setting up of permission to allow users to use various text formats. In this area, Anonymous users are allowed the restricted HTML format only. Rest can use the Basic HTML and Webform (default) text formats. 
@@ -42,6 +46,10 @@ Note that coordinator, doctor and nurse roles can be assigned by Project Manager
 
 # Search 
 Only authenticated users can use search functionality. 
+
+# Translation Management Core
+
+Coordinators, Doctors, Nurses and Project Manager roles can accept / reject translation jobs as well as submit them. Project managers can create translation jobs. Only administrators can administer translation management. 
 
 # User 
 View user information permission is given to Project managers, coordinator and healthcare workers. They can also change username. Additionally they can view the users email address. Patients do not have this permission.
