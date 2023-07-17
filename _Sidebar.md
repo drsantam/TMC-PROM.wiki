@@ -5,7 +5,7 @@
 - [[Enabling Modules]]
 - [[Patient Access Configuration Logic]]
 - [[Multilingual Capability]]
-- [[Setting Up Translation Tasks]]
+  - [[Setting Up Translation Tasks]]
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
