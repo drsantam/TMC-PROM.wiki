@@ -15,7 +15,24 @@ The following cartoon explains the concept.
 
 # Configuration
 
-Entity Handlers are configured in each individual webform. 
+Entity Handlers are configured in each individual webform. To do so open the webform for which this has to be enabled. Go to settings > Emails/Handlers tab. 
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/df576f9e-bf00-4664-a427-3ca18eb0799d)
+Click on the Add Handler Button and Choose Entity as the Handler
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/4a3ce7db-f39c-4213-9c09-394c13618b6f)
+A new form will open called "Add Entity Handler"
+1. Enter the title and a description 
+2. Then in the Entity settings click on Create a new entity
+3. Choose Entity Type as Content as in the dropdown though other entities can be created in this manner. 
+4. Once you click this you will a section will become visible which will allow you to map webform submission values to the respective content field. 
+5. It is important the the node title is set. You can choose to set this to any value but we generally set it to the UUID of the webform submission. 
+6. Next we map the questions fields to the respective content fields. 
+7. Once done click on Save button. 
+Note that there are a bunch of additional properties that can be set up but these can be kept to the default
+
+The output of the entire process will be that once a questionnaire is submitted, the handler will automatically create a new entity (in the above workflow a content) with the values chosen from the form. Multiple handlers can be created in this manner such that if there is a mix of questions from multiple questionnaires in a single form then respective questionnaire data can be pointed to the correct entity. 
+
+To illustrate this with an example suppose you have a questionnaire with the four questions : 2 questions from the EORTC QLQ C30 questionnaire and 2 from the BR 23 questionniare then create 2 handlers. The first handler maps the responses of the first 2 questions to the EORTC QLQ C30 questionnaire content type and the second handler will map the next 2 questions to the EORTC BR 23 questionnaire. 
+
 
 # Note
 Alternative ways for acheiving this:
