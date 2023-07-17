@@ -63,7 +63,7 @@
 * Webform Submission Export/Import
 * Webform UI
 * Webform
-* Webform Content Creator
+* Webform Entity Handler
 * Webform Views Integration
 * Webform Clientside Validation
 * Clientside Validation
