@@ -11,6 +11,7 @@ The native multi-lingual capabilities of drupal will allow translation of the co
 * Multilingual - Core Drupal module that provides multilingual capabilities.
 * Dropdown Language Switcher - Additional Module that enables the user to change the language using a dropdown. 
 * Translation Management - A module that allows some additional features to the translation management system 
+* Webform Translation Permission
 
 # Extensions enabled
 
