@@ -21,5 +21,5 @@
   - [[Enabled Modules]]
 - [[Questionnaire Configuration]]
   - [[Webform Node Configuration]]
-  - [[Webform Content Creator Configuration]]
+  - [[Webform Entity Handler Configuration]]
 
