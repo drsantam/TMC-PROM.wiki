@@ -62,3 +62,9 @@ The Drupal User Module enables us to choose which roles can provide translation 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/3eea03b8-964e-47c0-8db4-03817c79e821)
 
 
+## Webform Translation Permissions
+This is a small helper module that provides additional permissions for translating webforms without requiring permissions to be give for translating configuration. 
+
+### Permissions
+We enable the following permissions. Project Managers can translate any webform. Coordinators, nurses and doctors can translate own webform. 
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/003b94ea-fe85-4223-b884-258b9fae75fe)
