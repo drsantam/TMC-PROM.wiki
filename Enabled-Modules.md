@@ -5,6 +5,7 @@
 * Interface Translation
 * Dropdown Language Switcher
 * Translation Management System
+* Webform Translation Management
 
 ## Page Design
 * Layout Builder
