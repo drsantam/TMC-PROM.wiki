@@ -50,6 +50,7 @@
 * Views Flipped Table
 * Views Reference Field
 * Entity Reference Revisions
+* Views Aggregator Plus
 
 ## Webforms
 * Webform Attachment
