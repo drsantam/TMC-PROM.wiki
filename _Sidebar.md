@@ -20,8 +20,9 @@
   - [[Administer Users By Role Configuration]]
   - [[Enabled Modules]]
 - [[Questionnaire Configuration]]
+  - [[Setting Up Questionnaires]]
+  - [[Webform Settings]]
+  - [[Webform Permissions]]
   - [[Webform Node Configuration]]
   - [[Webform Entity Handler Configuration]]
-  - [[Webform Permissions]]
-  - [[Setting Up Questionnaires]]
 
