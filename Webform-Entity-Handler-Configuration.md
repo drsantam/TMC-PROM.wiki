@@ -16,9 +16,13 @@ The following cartoon explains the concept.
 # Configuration
 
 Entity Handlers are configured in each individual webform. To do so open the webform for which this has to be enabled. Go to settings > Emails/Handlers tab. 
+
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/df576f9e-bf00-4664-a427-3ca18eb0799d)
+
 Click on the Add Handler Button and Choose Entity as the Handler
+
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/4a3ce7db-f39c-4213-9c09-394c13618b6f)
+
 A new form will open called "Add Entity Handler"
 1. Enter the title and a description 
 2. Then in the Entity settings click on Create a new entity
