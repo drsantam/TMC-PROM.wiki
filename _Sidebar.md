@@ -22,4 +22,6 @@
 - [[Questionnaire Configuration]]
   - [[Webform Node Configuration]]
   - [[Webform Entity Handler Configuration]]
+  - [[Webform Permissions]]
+  - [[Setting Up Questionnaires]]
 
