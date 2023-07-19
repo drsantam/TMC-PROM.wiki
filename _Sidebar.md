@@ -6,6 +6,7 @@
 - [[Patient Access Configuration Logic]]
 - [[Multilingual Capability]]
   - [[Setting Up Translation Tasks]]
+  - [[Translation Management]]
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
