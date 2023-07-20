@@ -1,8 +1,8 @@
-In order to send mails please use the SMTP authentication support module. Available under configuration. Please note that the module will require the credentials for a smtp server which will be used for sending the email.
+In order to send mails please use the SMTP authentication support module or the PHP Mailer SMTP module. In both situations we recommend that you use the Key module to setup a key to represent the password. This will prevent its export in plain text in the configuration files. The settings for the mail will be available under configuration. Please note that the module will require the credentials for a smtp server which will be used for sending the email.
 Note that the following configuration options need to be completed:
-* Ensure that SMTP is set as the default mailsystem
+* Ensure that SMTP is set as the default mailsystem if using the SMTP authentication support module. Otherwise the Mailsystem Module is setup by the PHP mailer library.
 * Enter the smtp server name. 
 * Ensure the correct SMTP port is entered (see SMTP service documentation)
 * Use encrypted protocol - choose the correct option - TLS is recommended by most transactional email service providers.
-* Enter the username and password for SMTP authentication. 
+* Enter the username and password for SMTP authentication if the SMTP server requires authentication (most should).
 * Chose the email from and email name options
