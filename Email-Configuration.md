@@ -6,3 +6,7 @@ Note that the following configuration options need to be completed:
 * Use encrypted protocol - choose the correct option - TLS is recommended by most transactional email service providers.
 * Enter the username and password for SMTP authentication if the SMTP server requires authentication (most should).
 * Chose the email from and email name options
+
+:warning: If you are using the PHPMailer SMTP module to send your mails via SMTP servers then it would be necessary to setup the Mail System Module and configure it also so that mails can be sent out. The mail system module allows you to have seperate configurations for different modules. Remember to change the Default mail system formatters and senders to PHPMailer SMTP. Otherwise mails will not be sent out. With SMTP authentication system this configuration is not required as the SMTP authentication system will have a mailing system in itself. 
+
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/04e62398-95b3-433a-a9d5-09bb3a718a2d)
