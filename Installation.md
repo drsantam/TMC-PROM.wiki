@@ -1,5 +1,5 @@
 In order to simplify installation, the project has been created to use Docker to install Drupal and the database. The following are the steps to be followed for installation
-1. Use the dockerfile at https://github.com/drsantam/prom/tree/main to create the docker image or use the drupal docker image available at the following gitlab URL: https://registry.gitlab.com/chavi/prom/prom:latest 
+1. Use the dockerfile at https://github.com/drsantam/prom/tree/main to create the docker image or use the drupal docker image available at the following gitlab URL: https://registry.gitlab.com/chavi/prom/prom:10.1 (for the Drupal version 10.1)
 2. The docker compose is available at https://github.com/drsantam/prom/tree/main Note that the docker compose file defines a external network called prom_network which allows the drupal container to communicate to the mysql database container. It also defines two docker volumes viz. promsite to hold the promsite data and promdb to persist the database. Note that the database is a mysql database. You can modify these names.
 3. Running docker compose will install the latest drupal version with all contributed modules. 
 4. All contributed modules will be available under web > modules > contrib subdirectory. 
