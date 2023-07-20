@@ -11,7 +11,6 @@
   - [[Create Roles]]
   - [[Super Login Configuration]]
   - [[Account Setting Configuration]]
-  - [[Profile Configuration]]
   - [[Email Configuration]]
   - [[Date Time Format Configuration]]
   - [[Language Configuration]]
