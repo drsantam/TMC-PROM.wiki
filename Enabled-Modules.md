@@ -23,7 +23,8 @@
 * Entity Print
 * Masquerade
 * Pathauto
-* SMTP Authentication Support
+* PHPMailer SMTP
+* Mail System
 * Token
 
 ## Automatic Titles
