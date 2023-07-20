@@ -10,8 +10,9 @@ id1[Setting up User Credentials]
 id2[Setting up User Roles]
 id3[Setting up User Permissions]
 id4[Setting up User Preferred Language]
-id5[Setting up User Language Translation Skills]
-id1 --> id2 --> id3 --> id4 --> id5
+id5[Contact Settings]
+id6[Setting up User Language Translation Skills]
+id1 --> id2 --> id3 --> id4 --> id5 --> id6
 ```
 ## Setting Up User Credentials 
 
