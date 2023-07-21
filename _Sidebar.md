@@ -20,6 +20,7 @@
   - [[Administer Users By Role Configuration]]
   - [[Enabled Modules]]
   - [[Pathauto Configuration]]
+  - [[Redirect Configuration | Redirect-Module-Configuration]]
 - [[Questionnaire Configuration]]
   - [[Setting Up Questionnaires]]
   - [[Webform Settings]]
