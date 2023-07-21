@@ -4,6 +4,7 @@ The following page contains a list of pages where configuration of the various a
 * [[Date Time Format Configuration | Date-Time-Format-Configuration]]
 * [[Enabled Modules | Enabled-Modules]]
 * [[Pathauto Configuration | Pathauto-Configuration]]
+* [[Redirect Configuration | Redirect-Configuration]]
 
 ## Multi-lingual capability configuration
 * [[Language Configuration|Language-Configuration]]
