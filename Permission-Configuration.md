@@ -37,6 +37,12 @@ Creating, editing and deleting media can be done by Project Managers. However th
 # Node
 View published content permission is provided to all users. Further refinements of permissions will be done by the permission by terms. 
 
+# Node View Permissions
+While view published content permission is provided, users (including anonymous users can also see the content created when the [[Webform Entity Handler | Webform-Entity-Handler-Configuration ]] module creates new questionnaire content after a webform submission. This is of course undesirable. We use Node view permissions to restrict view access to these nodes to only coordinators, doctors, nurses and project managers. 
+Note that permission to view Article and Basic page is provided to all users so that they can view the website. Webform node content permission is not provided as access to this controlled using [[Permissions by Term Module | Permission-By-Term-Configuration]]. 
+
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/db0facc6-7557-4638-acdc-31419a546eb8)
+
 # Permissions by Term
 Project managers are allowed to assign terms on the Node edit page and user edit page. Doctors, nurses and coordinators can assign terms on the user edit page only. Thus project managers can restrict patients to a particular project and also determine which forms should be shown to the patients. Doctors, nurses and coordinators can primarily determine which terms the patient has access to. This ties in with the Administer User by Role permissions noted above. See the [[Permission by term configuration|Permission-By-Term-Configuration]] page. 
 
