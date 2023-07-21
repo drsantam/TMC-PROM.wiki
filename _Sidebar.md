@@ -19,6 +19,7 @@
   - [[Permission By Term Configuration]]
   - [[Administer Users By Role Configuration]]
   - [[Enabled Modules]]
+  - [[Pathauto Configuration]]
 - [[Questionnaire Configuration]]
   - [[Setting Up Questionnaires]]
   - [[Webform Settings]]
