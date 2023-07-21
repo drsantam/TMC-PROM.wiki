@@ -11,12 +11,11 @@ The following page contains a list of pages where configuration of the various a
 ## Account configuration
 * [[Super Login Configuration | Super-Login-Configuration]]
 * [[Account Setting Configuration | Account-Setting-Configuration]]
-* [[Profile Configuration | Profile-Configuration]]
 
 ## Permission System
 * [[Create Roles | Create-Roles]]
 * [[Permission Configuration | Permission-Configuration]]
 * [[Permission by Term Configuration | Permission-By-Term-Configuration]]
-* [[Administer-Users-By-Role-Configuration]]
+* [[Administer Users By Role Configuration|Administer-Users-By-Role-Configuration]]
 * [[Webform Permissions | Webform-Permissions]]
 
