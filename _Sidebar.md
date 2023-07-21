@@ -10,6 +10,7 @@
 - [[Configuration]]
   - [[Create Roles]]
   - [[Super Login Configuration]]
+  - [[Login Logout Redirect Per Role]]
   - [[Account Setting Configuration]]
   - [[Email Configuration]]
   - [[Date Time Format Configuration]]
