@@ -40,6 +40,7 @@
 ## Access and Permissions
 * Permissions by Term
 * Administer user by role
+* Node view permissions
 
 ## Views
 * Views Add Button
