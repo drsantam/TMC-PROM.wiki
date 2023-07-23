@@ -2,6 +2,8 @@ Project Managers, Doctors, Nurses and Coordinators can create accounts for users
 
 The ability to create accounts is provided to all of these roles to ease the account creation process for new patients. The default URL for the page where new user accounts are created is [site-name]/admin/people/create
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7ps5kspVFns" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 The following flowchart shows the key aspects of creating an user account on the system. 
 
 ```mermaid
