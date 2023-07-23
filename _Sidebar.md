@@ -32,5 +32,7 @@
   - [[Log Into the Website]]
   - [[Create a New Questionnaire]]
   - [[Create a New User Account]]
+- [[Videos]]
+  - [[Create Account Video]]
 
 
