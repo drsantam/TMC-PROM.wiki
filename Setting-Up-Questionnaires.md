@@ -39,7 +39,8 @@ The Radios element can allow the user to enter multiple options. Note that the r
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/eaa5c322-d2ba-4f0e-b0b6-7dc837554ea0)
 
-There are multiple options by which these options can be shown. For example you can show them as a radio option in a single coloumn or as a radio button
+There are multiple options by which these options can be shown. For example you can show them as a radio option in a single coloumn or as a radio button. 
+
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/3b32dbc0-e321-4d5f-b6bf-24059c750d57)
 
 The following image shows how the options will look like if the option of single column is choosen. 
