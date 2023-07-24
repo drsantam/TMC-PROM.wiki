@@ -30,8 +30,8 @@
   - [[Webform Entity Handler Configuration]]
 - [[Howtos]]
   - [[Log Into the Website]]
+  - [[Questionnaire Creation Checklist]]
   - [[Create a New Questionnaire]]
   - [[Create a New User Account]]
-  - [[Questionnaire Creation Checklist]]
 
 
