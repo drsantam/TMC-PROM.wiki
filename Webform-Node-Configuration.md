@@ -4,7 +4,7 @@ The Webform node is a content type that allows the display of a given webform. W
 We do not display author name and publication date / time. 
 
 ## Manage fields
-A new field called "Project Name" is created. A single project name can be selected for a given content. The body field is not deleted but will be disabled when the form is displayed. This field references to the vocabulary for projects created to ensure that patients can see only the [[projects they need to see|Display-Questionnaires-Available]]. 
+A new field called "Project Name" is created. A single project name can be selected for a given content. The body field is not deleted but will be disabled when the form is displayed. This field references to the vocabulary for projects created to ensure that patients can see only the [[projects they need to see|View-Configuration-Questionnaire]]. 
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/26fa6bfb-c33d-43be-92be-048ef0aed5bd)
 
