@@ -16,6 +16,7 @@
   - [[Date Time Format Configuration]]
   - [[Language Configuration]]
   - [[Language Detection Configuration]]
+  - [[Entity Access by Role Field Configuration|Entity-Access-By-Role-Field-Configuration]]
   - [[Permission Configuration]]
   - [[Permission By Term Configuration]]
   - [[Administer Users By Role Configuration]]
