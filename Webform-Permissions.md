@@ -37,14 +37,11 @@ In addition to the above global permissions certain access controls are required
 
 We recommend that the following permissions be given for a patient reported outcome measure questionnaire.
 
-* Only patients should be able to create submissions. Do not allow unauthenticated users to create webform submissions for data integrity and site security reasons. 
-![image](https://github.com/drsantam/TMC-PROM/assets/10681456/43a88430-622e-4445-9e3d-adecf8068d87)
-
 * Administer the Webform and the Submission
 Permission granted to Project Managers and Administrators. Note that it is entirely possible to customise this and restrict the availability to other roles. 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/53473d08-c720-49dc-aab9-456e9f66ead6)
 
-This set of permission ensures that only patients can submit responses to the questionnaires and project managers can change the configuration of the Webform. Note that the administer permission is optional and should be given only and only if we need the project Manager to actually use or edit the questionnaire. 
+This set of permission ensures that project managers can change the configuration of the Webform. Note that the administer permission is optional and should be given only and only if we need the project Manager to actually use or edit the questionnaire. 
 
 To understand the impact of this permission please see the following two images:
 
