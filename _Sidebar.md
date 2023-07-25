@@ -35,5 +35,6 @@
   - [[Questionnaire Creation Checklist]]
   - [[Create a New Questionnaire]]
   - [[Create a New User Account]]
+  - [[Create a Views Page to display Questionnaires|View-Configuration-Questionnaire]]
 
 
