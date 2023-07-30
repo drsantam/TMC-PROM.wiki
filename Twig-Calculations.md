@@ -15,6 +15,8 @@ The computed twig examples shown in the following sections are learnt from this 
  - if, else, elseif allow creating if else loops, always to be ended with {% endif %} statement.
  - {% for -%} loops allow us to iterate through values in an array. Note the - in front of the % sign. This is needed. To be ended by an {% endfor %} statement. 
 
+3. The filter function filters the elements of an array based on criteria. For example `{% for v in scores|filter(v => v is not empty) -%}` in this for loop, the filter is filtering out elements in the array scores which values are empty. 
+
 # Examples
 
 ## Calculate with missing values
