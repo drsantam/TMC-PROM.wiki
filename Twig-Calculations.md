@@ -67,10 +67,22 @@ Example for CX24 Pain Experience Score.
 * Next the `raw score` is transformed into a `score` ranging between 0 - 100. Basically it is `((raw_score-1)/range)*100` where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
 * Finally we have a condition that if there are no items in the `full_scores` array i.e. all answers are missing then the `score` will be blank.  
 
+The diagram of the code is shown below:
+
+```mermaid
+flowchart TD
+    A[Create Array of Values from questions to be included in score] --> B(Remove Blank Values from Array)
+    B --> C{Check Number of Elements in Array}
+    C -->|Zero Elements| D[Return Blank Score]
+    C -->|More than Zero| E[Calculate Sum of the array]
+    E --> F[Raw score = sum/number of elements in array i.e. average]
+    F -->|Linear Transformation| G[Score = Standardized Score ranging between 0 to 100]
+```
 
 To understand the logic for calculation of the average (raw score) from the available answers for a multi-item domain score please refer to the EORTC QLQ C30 scoring manual. As per the manual this is a simple form of imputation. Please see the screenshot below of page 10 of the scoring manual to understand this. 
 
 ![image](https://github.com/drsantam/TMC-PROM/assets/10681456/6cb18648-3ce5-47ca-9eb8-6e7bcd81949b)
+
 
 
 ## EORTC Functional Scale calculation
