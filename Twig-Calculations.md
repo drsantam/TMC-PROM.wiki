@@ -38,9 +38,20 @@ One of the issues with PRO questionnaires is that questions may not be answered.
 Example for C30 Pain score calculation. 
 
 ```
-      {% set raw_score = (data.c30_q9+data.c30_q19)/2 %}
-      {% set score = ((raw_score-1)/3)*100  %}
-      {{ (score|round(1,'ceil')) }}
+{% set scores = [data.cx24_q31,data.cx24_q32,data.cx24_q33,data.cx24_q34,data.cx24_q35,data.cx24_q36,data.cx24_q37,data.cx24_q39,data.cx24_q41,data.cx24_q42+data.cx24_q43] %} {# Create an array called scores with values of 4 questions from which the physical functioning score will be derived.#} 
+{% set full_scores = [] %} {# Initialise an empty array called full_scores which will contain only non-empty values #}
+{% for v in scores|filter(v => v is not empty) -%} {# Filter values from the scores array which are not empty using a for loop #}
+{% set full_scores = full_scores|merge([v]) %} {# Put these values in the full_scores array #}
+{% endfor %} {# End the for loop #}
+{% if full_scores|length > 0 %} {# Check if the array is empty ie. none of the questions have been answered. Otherwise a divide by 0 error will occur when calculating average #}
+{% set raw_score = full_scores|reduce((carry,v) => carry+v) %} {# Obtain the sum of the full_scores array#}
+{% set raw_score = raw_score/(full_scores|length)  %} {# Divide by the length of the full_scores array to get an average value.#}
+{% set score = ((raw_score-1)/3)*100  %} {# Calculate Symptom Score #}
+{{score}}  {# Return the score value #}
+{% else %} 
+{% set score = '' %} {# Make score is empty if none of the questions have been answered #}
+{{ score }} {# Return the score value #}
+{% endif %} {# End the loop #}
 
 ```
 
