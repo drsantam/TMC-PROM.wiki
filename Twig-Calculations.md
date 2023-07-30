@@ -9,11 +9,11 @@ The computed twig examples shown in the following sections are learnt from this 
 1. To add the value of the field in the calculation use the data.xxx notation where data. means the data of the xxx field. Please remember that xxx will be the KEY of the questionnaire element (field) and not the title. In practice this means for a question which reads as "What is the level of pain you had in the past 1 week" and the KEY "pain_q1" the value will be obtained when you use the variable data.pain_q1. This is an important gotcha and the reason why naming conventions are important for the questionnaire keys. 
 
 2. Curly brackets are used to enclose the value in two ways. This is important to remember (see this [[page|https://twig.symfony.com/doc/3.x/templates.html]] for details):
- - {% ... %} will execute statements. Note the % signs inside the curly brackets. 
- - {{ .... }} will output the result of a calculation. Note the double curly brackers. 
+ - `{% ... %}` will execute statements. Note the % signs inside the curly brackets. 
+ - `{{ .... }}` will output the result of a calculation. Note the double curly brackers. 
  - set allows us to set a value to a variable. 
- - if, else, elseif allow creating if else loops, always to be ended with {% endif %} statement.
- - {% for -%} loops allow us to iterate through values in an array. Note the - in front of the % sign. This is needed. To be ended by an {% endfor %} statement. 
+ - if, else, elseif allow creating if else loops, always to be ended with `{% endif %}` statement.
+ - `{% for -%}` loops allow us to iterate through values in an array. Note the - in front of the % sign. This is needed. To be ended by an `{% endfor %}` statement. 
 
 3. The filter function filters the elements of an array based on criteria. For example `{% for v in scores|filter(v => v is not empty) -%}` in this for loop, the filter is filtering out elements in the array scores which values are empty. 
 
