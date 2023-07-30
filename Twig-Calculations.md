@@ -14,14 +14,24 @@ The computed twig examples shown in the following sections are learnt from this 
 
 # Examples
 
-## Calculate Average
-This code snippet is taken from the twigfiddle created by [[yce4ri|https://twigfiddle.com/yce4ri]]. This calculates the average of the values of the array called myValues. 
+## Calculate with missing values
+One of the issues with PRO questionnaires is that questions may not be answered. In this case transformed scores are harder to calculate. Simply putting a twig formuala which does sums will result in errors as missing values will not be computed. Following is a snippet of a twig calculation which calculates the average based on the questions that have been answered for the Xeqls physical functioning domain. 
 
 ```
-{% set myValues = [1, 2, 3,, 5] %}
-{% set average = (myValues | reduce((sum, val) => sum + val, 0)) / (myValues | length) %}
+{% set scores = [data.xeql1,data.xeql6,data.xeql10,data.xeql12] %} # Create an array called scores with values of 4 questions from which the physical functioning score will be derived. 
+{% set full_scores = [] %} # Initialise an empty array called full_scores which will contain only non-empty values
+{% for v in scores|filter(v => v is not empty) -%} # Filter values from the scores array which are not empty using a for loop
+{% set full_scores = full_scores|merge([v]) %} # Put these values in the full_scores array
+{% endfor %} # End the for loop
+{% if full_scores|length > 0 %} # Check if the array is empty ie. none of the questions have been answered. Otherwise a divide by 0 error will occur when calculating average
+{% set score = full_scores|reduce((carry,v) => carry+v) %} # Obtain the sum of the full_scores array
+{% set score = score/(full_scores|length)  %} # Divide by the length of the full_scores array to get an average value.
+{{score}}  # Return the score value
+{% else %} 
+{% set score = '' %} # Make score is empty if none of the questions have been answered
+{{ score }} # Return the score value
+{% endif %} # End the loop
 
-{{ average }} {# 3 #}
 ```
 ## EORTC Symptom Score calculation
 
