@@ -36,5 +36,6 @@
   - [[Create a New Questionnaire]]
   - [[Create a New User Account]]
   - [[Display Questionnaires Available|View-Configuration-Questionnaire]]
+  - [[Twig Calculations]]
 
 
