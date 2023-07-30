@@ -60,14 +60,13 @@ Example for CX24 Pain Experience Score.
 
 ```
 
-* The first line of the statement is  setting up an array called scores. 
-* After that we initialise an empty array of numbers called full_scores.
-* The next step is creating a new array called full_scores which is will store the values which are NOT empty. This is done using a for loop i.e. iterate over each value of the array called scores and keep only those which are non empty. 
-* Once this new array is created we will calculate the average of the full_scores to get the raw_score. Note that this calculation will only be done if the number of values in the full_scores array is more than 0 (i.e. at least one value is present). 
-* Next the raw score is transformed into a score ranging between 0 - 100. Basically it is ((raw_score-1)/range)*100 where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
-* Finally we have a condition that if there are no items in the full_scores array i.e. all answers are missing then the score will be blank.  
+* The first line of the statement is  setting up an array called `scores`. 
+* After that we initialise an empty array of numbers called `full_scores`.
+* The next step is populating the array called `full_scores` which is will store the values from the `scores` array which are **NOT empty**. This is done using a for loop i.e. iterate over each value of the array called `scores` and keep only those which are non empty. 
+* Once this new `full_scores` array is created we will calculate the **average** of the `full_scores` to get the `raw_score`. Note that this calculation will only be done if the number of values in the `full_scores` array is more than 0 (i.e. at least one value is present). Else it will throw a divide by 0 error. 
+* Next the `raw score` is transformed into a `score` ranging between 0 - 100. Basically it is `((raw_score-1)/range)*100` where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
+* Finally we have a condition that if there are no items in the `full_scores` array i.e. all answers are missing then the `score` will be blank.  
 
-Note that these can be made into a single line but that makes the code very hard to read and understand. 
 
 To understand the logic for calculation of the average (raw score) from the available answers for a multi-item domain score please refer to the EORTC QLQ C30 scoring manual. As per the manual this is a simple form of imputation. Please see the screenshot below of page 10 of the scoring manual to understand this. 
 
