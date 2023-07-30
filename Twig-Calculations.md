@@ -14,6 +14,15 @@ The computed twig examples shown in the following sections are learnt from this 
 
 # Examples
 
+## Calculate Average
+This code snippet is taken from the twigfiddle created by [[yce4ri|https://twigfiddle.com/yce4ri]]. This calculates the average of the values of the array called myValues. 
+
+```
+{% set myValues = [1, 2, 3,, 5] %}
+{% set average = (myValues | reduce((sum, val) => sum + val, 0)) / (myValues | length) %}
+
+{{ average }} {# 3 #}
+```
 ## EORTC Symptom Score calculation
 
 Example for C30 Pain score calculation. 
