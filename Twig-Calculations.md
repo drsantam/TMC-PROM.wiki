@@ -11,6 +11,9 @@ The computed twig examples shown in the following sections are learnt from this 
 2. Curly brackets are used to enclose the value in two ways. This is important to remember (see this [[page|https://twig.symfony.com/doc/3.x/templates.html]] for details):
  - {% ... %} will execute statements. Note the % signs inside the curly brackets. 
  - {{ .... }} will output the result of a calculation. Note the double curly brackers. 
+ - set allows us to set a value to a variable. 
+ - if, else, elseif allow creating if else loops, always to be ended with {% endif %} statement.
+ - {% for -%} loops allow us to iterate through values in an array. Note the - in front of the % sign. This is needed. To be ended by an {% endfor %} statement. 
 
 # Examples
 
