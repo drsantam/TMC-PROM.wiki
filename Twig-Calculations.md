@@ -74,22 +74,19 @@ To understand the logic for calculation of the average (raw score) from the avai
 In the following section we show the calculation for the EORTC QLQ C30 Role functioning score. 
 
 ```
-      {% set raw_score = (data.c30_q6+data.c30_q7)/2 %}
-      {% set score = (1 -((raw_score-1)/3))*100  %}
-      {{ (score|round(1,'ceil')) }}
+{% set scores = [data.cx24_q31, data.cx24_q32, data.cx24_q33, data.cx24_q34, data.cx24_q35, data.cx24_q36, data.cx24_q37, data.cx24_q39, data.cx24_q41, data.cx24_q42, data.cx24_q43] %} 
+{% set full_scores = [] %} 
+{% for v in scores|filter(v => v is not empty) -%} 
+{% set full_scores = full_scores|merge([v]) %} 
+{% endfor %}
+{% if full_scores|length > 0 %} 
+{% set raw_score = full_scores|reduce((carry,v) => carry+v) %} 
+{% set raw_score = raw_score/(full_scores|length)  %}
+{% set score = ((1-(raw_score-1)/3))*100  %}
+{{score}}  
+{% else %} 
+{% set score = '' %} 
+{{ score }} 
+{% endif %}
 ```
-The logic is self explanatory and as compared to the symptom scale we basically reverse the score by subtracting from 1 in the second step. 
-
-## EORTC Sexual Function Scale calculation
-
-This tricky problem arises when a braching logic is used in the field to display other fields. In this case the fields are not shown to the user and implementing a simple calculation will throw an error. 
-
-```
-      {% if data.cx24_q54 is not empty %}
-      {% set raw_score = (data.cx24_q54) %}
-      {% set score = ((raw_score-1)/3)*100  %}
-      {{ (score|round(1,'ceil')) }} 
-      {% endif %}
-```
- 
-In the above we are calculating the sexual enjoyment score only if the patient answers that they have been sexually active in the past 4 weeks. The first line therefore queries if the data.cx24_54 is not empty i.e. not shown to user and then implements the rest of the scoring system. Note the {% endif %} statement at the end as the calculation is placed inside a if else block. 
+The logic is self explanatory and as compared to the symptom scale we basically **reverse** the score by subtracting from 1. 
