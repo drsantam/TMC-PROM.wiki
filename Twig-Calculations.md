@@ -35,31 +35,39 @@ One of the issues with PRO questionnaires is that questions may not be answered.
 ```
 ## EORTC Symptom Score calculation
 
-Example for C30 Pain score calculation. 
+Example for CX24 Pain Experience Score. 
 
 ```
-{% set scores = [data.cx24_q31,data.cx24_q32,data.cx24_q33,data.cx24_q34,data.cx24_q35,data.cx24_q36,data.cx24_q37,data.cx24_q39,data.cx24_q41,data.cx24_q42+data.cx24_q43] %} {# Create an array called scores with values of 4 questions from which the physical functioning score will be derived.#} 
-{% set full_scores = [] %} {# Initialise an empty array called full_scores which will contain only non-empty values #}
-{% for v in scores|filter(v => v is not empty) -%} {# Filter values from the scores array which are not empty using a for loop #}
-{% set full_scores = full_scores|merge([v]) %} {# Put these values in the full_scores array #}
-{% endfor %} {# End the for loop #}
-{% if full_scores|length > 0 %} {# Check if the array is empty ie. none of the questions have been answered. Otherwise a divide by 0 error will occur when calculating average #}
-{% set raw_score = full_scores|reduce((carry,v) => carry+v) %} {# Obtain the sum of the full_scores array#}
-{% set raw_score = raw_score/(full_scores|length)  %} {# Divide by the length of the full_scores array to get an average value.#}
-{% set score = ((raw_score-1)/3)*100  %} {# Calculate Symptom Score #}
-{{score}}  {# Return the score value #}
+{% set scores = [data.cx24_q31, data.cx24_q32, data.cx24_q33, data.cx24_q34, data.cx24_q35, data.cx24_q36, data.cx24_q37, data.cx24_q39, data.cx24_q41, data.cx24_q42, data.cx24_q43] %} 
+{% set full_scores = [] %} 
+{% for v in scores|filter(v => v is not empty) -%} 
+{% set full_scores = full_scores|merge([v]) %} 
+{% endfor %}
+{% if full_scores|length > 0 %} 
+{% set raw_score = full_scores|reduce((carry,v) => carry+v) %} 
+{% set raw_score = raw_score/(full_scores|length)  %}
+{% set score = ((raw_score-1)/3)*100  %}
+{{score}}  
 {% else %} 
-{% set score = '' %} {# Make score is empty if none of the questions have been answered #}
-{{ score }} {# Return the score value #}
-{% endif %} {# End the loop #}
+{% set score = '' %} 
+{{ score }} 
+{% endif %}
 
 ```
 
-* The first line of the statement is calculating the raw score which is the average of the answers for Questions number 9 and 19. The set command is used to set the raw_score value to the average. 
-* The second line is used to transform the score as in the EORTC scoring manual. Basically it is ((raw_score-1)/range)*100 where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
-* The third line is just displaying the value after rounding off to one digit. Note the syntax {{ value | round }}. The pipe operator basically passes the value to the round function in twig. The 'ceil' argument is provided to the round function so that it rounds the value up. To see what this means in practice refer to the documentation [[here|https://twig.symfony.com/doc/2.x/filters/round.html]].
+* The first line of the statement is  setting up an array called scores. 
+* After that we initialise an empty array of numbers called full_scores.
+* The next step is creating a new array called full_scores which is will store the values which are NOT empty. This is done using a for loop i.e. iterate over each value of the array called scores and keep only those which are non empty. 
+* Once this new array is created we will calculate the average of the full_scores to get the raw_score. Note that this calculation will only be done if the number of values in the full_scores array is more than 0 (i.e. at least one value is present). 
+* Next the raw score is transformed into a score ranging between 0 - 100. Basically it is ((raw_score-1)/range)*100 where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
+* Finally we have a condition that if there are no items in the full_scores array i.e. all answers are missing then the score will be blank.  
 
 Note that these can be made into a single line but that makes the code very hard to read and understand. 
+
+To understand the logic for calculation of the average (raw score) from the available answers for a multi-item domain score please refer to the EORTC QLQ C30 scoring manual. As per the manual this is a simple form of imputation. Please see the screenshot below of page 10 of the scoring manual to understand this. 
+
+![image](https://github.com/drsantam/TMC-PROM/assets/10681456/6cb18648-3ce5-47ca-9eb8-6e7bcd81949b)
+
 
 ## EORTC Functional Scale calculation
 
