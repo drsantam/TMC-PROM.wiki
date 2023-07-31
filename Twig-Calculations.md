@@ -105,6 +105,8 @@ In the following section we show the calculation for the EORTC QLQ C30 Role func
 {{ score }} 
 {% endif %}
 ```
+
+
 The logic is self explanatory and as compared to the symptom scale we basically **reverse** the score by subtracting from 1. 
 
 ## PROCTCAE Composite Grade Calcuation
@@ -112,9 +114,9 @@ The logic is self explanatory and as compared to the symptom scale we basically 
 PROCTCAE composite grades are calculated using a very different manner. Essentially grade scores are assigned based on the frequency, severity and interference items. The scoring algorithm is described by [[Basch et al.|http://dx.doi.org/10.1177/1740774520975120]]. As this is not a computation but more of a lookup of a value an array based lookup can be done. Note that this would NOT be an efficient way to implement this in a large installation where several hundreds of patients are filling PROCTCAE questionnaires. In that case a custom module would be a more efficient solution. However for our purposes the following computed twig code will lookup the composite grade. In the example below, we will show the composite grade for the **Pain in the Abdominal Area PROCTCAE term**. 
 
 ```
-{% set freq = data.proctcae_abdominal_pain_frequency %}
-{% set sev = data.proctcae_abdominal_pain_severity %}
-{% set int = data.proctcae_abdominal_pain_interference %}
+{% set val1 = data.proctcae_abdominal_pain_frequency %}
+{% set val2 = data.proctcae_abdominal_pain_severity %}
+{% set val3 = data.proctcae_abdominal_pain_interference %}
 
 {% set tbl = [
 	{'frequency': 0, 'severity': 0, 'interference': 0, 'grade': 0},
@@ -221,17 +223,148 @@ PROCTCAE composite grades are calculated using a very different manner. Essentia
 ] %}
 
 
-{% set matchingRow = tbl|filter(item => item.frequency == freq and item.severity == sev and item.interference == int)|last %}
+{% set matchingRow = tbl|filter(item => item.frequency == val1 and item.severity == val2 and item.interference == val3)|last %}
 
 {% if matchingRow %}
   {% set grade = matchingRow.grade %}
-  {{ grade }}
-{% else %}
-  Not Found
+{% elseif val1 is not empty %}
+  {% set grade = 0 %}
+{% else %}  
+  {% set grade = '' %}
 {% endif %}
+{{grade}}
+
 ```
 * To walk through the code. The first set of instructions assigns the frequency, severity and interference scores to the freq, sev and int objects. 
 * Next a lookup array is initialised with values corresponding to [[Basch et al.|http://dx.doi.org/10.1177/1740774520975120]] (see Appendix for the values). 
 * Finally, we create a matchingRow array which has the last value from the lookup table (called tbl). 
-* We pass through a if else statement which checks if the matchingRow array exists and if does then sets the grade to the value obtained from the grade row in the lookup table. If not then it returns Not Found. 
+* We pass through a if else statement which checks if the matchingRow array exists and if does then sets the grade to the value obtained from the grade row in the lookup table. if not it checks if the frequency value is filled. Note that this is a start of the branching logic for display of the two subsequent questions in PROCTCAE. Hence if this is 0 grade is set at 0. Finally if both conditions are not met, then it returns a blank value. 
 
+### Frequency Severity Scale Calculation Example
+
+```
+{% set val1 = data.proctcae_palpitation_frequency %}
+{% set val2 = data.proctcae_palpitation_severity %}
+
+{% set tbl = [
+	{ 'frequency' : 0, 'severity': 0, 'grade' : 0},
+	{ 'frequency' : 1, 'severity': 0, 'grade' : 1},
+	{ 'frequency' : 1, 'severity': 1, 'grade' : 1},
+	{ 'frequency' : 1, 'severity': 2, 'grade' : 1},
+	{ 'frequency' : 2, 'severity': 0, 'grade' : 1},
+	{ 'frequency' : 2, 'severity': 1, 'grade' : 1},
+	{ 'frequency' : 3, 'severity': 0, 'grade' : 1},
+	{ 'frequency' : 3, 'severity': 1, 'grade' : 1},
+	{ 'frequency' : 4, 'severity': 0, 'grade' : 1},
+	{ 'frequency' : 4, 'severity': 1, 'grade' : 1},
+	{ 'frequency' : 1, 'severity': 3, 'grade' : 2},
+	{ 'frequency' : 1, 'severity': 4, 'grade' : 2},
+	{ 'frequency' : 2, 'severity': 2, 'grade' : 2},
+	{ 'frequency' : 2, 'severity': 3, 'grade' : 2},
+	{ 'frequency' : 2, 'severity': 4, 'grade' : 2},
+	{ 'frequency' : 3, 'severity': 2, 'grade' : 2},
+	{ 'frequency' : 4, 'severity': 2, 'grade' : 2},
+	{ 'frequency' : 3, 'severity': 3, 'grade' : 3},
+	{ 'frequency' : 3, 'severity': 4, 'grade' : 3},
+	{ 'frequency' : 4, 'severity': 3, 'grade' : 3},
+	{ 'frequency' : 4, 'severity': 4, 'grade' : 3},
+] %}
+
+
+{% set matchingRow = tbl|filter(item => item.frequency == val1 and item.severity == val2)|last %}
+
+{% if matchingRow %}
+  {% set grade = matchingRow.grade %}
+{% elseif val1 is not empty %}
+  {% set grade = 0 %}
+{% else %}  
+  {% set grade = '' %}
+{% endif %}
+{{grade}}
+```
+### Severity Interference Scale Calculation Example
+
+```
+{% set val1 = data.proctcae_dyspnea_severity %}
+{% set val2 = data.proctcae_dyspnea_interference %}
+
+{% set tbl = [
+	{ 'severity' : 0, 'interference': 0, 'grade' : 0},
+	{ 'severity' : 1, 'interference': 0, 'grade' : 1},
+	{ 'severity' : 1, 'interference': 1, 'grade' : 1},
+	{ 'severity' : 1, 'interference': 2, 'grade' : 1},
+	{ 'severity' : 2, 'interference': 0, 'grade' : 1},
+	{ 'severity' : 2, 'interference': 1, 'grade' : 1},
+	{ 'severity' : 3, 'interference': 0, 'grade' : 1},
+	{ 'severity' : 1, 'interference': 3, 'grade' : 2},
+	{ 'severity' : 1, 'interference': 4, 'grade' : 2},
+	{ 'severity' : 2, 'interference': 2, 'grade' : 2},
+	{ 'severity' : 2, 'interference': 3, 'grade' : 2},
+	{ 'severity' : 3, 'interference': 1, 'grade' : 2},
+	{ 'severity' : 3, 'interference': 2, 'grade' : 2},
+	{ 'severity' : 4, 'interference': 0, 'grade' : 2},
+	{ 'severity' : 4, 'interference': 1, 'grade' : 2},
+	{ 'severity' : 4, 'interference': 2, 'grade' : 2},
+	{ 'severity' : 2, 'interference': 4, 'grade' : 3},
+	{ 'severity' : 3, 'interference': 3, 'grade' : 3},
+	{ 'severity' : 3, 'interference': 4, 'grade' : 3},
+	{ 'severity' : 4, 'interference': 3, 'grade' : 3},
+	{ 'severity' : 4, 'interference': 4, 'grade' : 3},
+] %}
+
+
+{% set matchingRow = tbl|filter(item => item.severity == val1 and item.interference == val2)|last %}
+
+{% if matchingRow %}
+  {% set grade = matchingRow.grade %}
+{% elseif val1 is not empty %}
+  {% set grade = 0 %}
+{% else %}  
+  {% set grade = '' %}
+{% endif %}
+
+{{grade}}
+```
+### Frequency Interference Scale Calculation Example
+
+```
+{% set val1 = data.proctcae_fecal_incontinence_frequency %}
+{% set val2 = data.proctcae_fecal_incontinence_interference %}
+
+{% set tbl = [
+	{ 'frequency' : 0, 'interference': 0, 'grade' : 0},
+	{ 'frequency' : 1, 'interference': 0, 'grade' : 1},
+	{ 'frequency' : 1, 'interference': 1, 'grade' : 1},
+	{ 'frequency' : 1, 'interference': 2, 'grade' : 1},
+	{ 'frequency' : 2, 'interference': 0, 'grade' : 1},
+	{ 'frequency' : 2, 'interference': 1, 'grade' : 1},
+	{ 'frequency' : 2, 'interference': 2, 'grade' : 1},
+	{ 'frequency' : 3, 'interference': 0, 'grade' : 1},
+	{ 'frequency' : 3, 'interference': 1, 'grade' : 1},
+	{ 'frequency' : 4, 'interference': 0, 'grade' : 1},
+	{ 'frequency' : 4, 'interference': 1, 'grade' : 1},
+	{ 'frequency' : 1, 'interference': 3, 'grade' : 2},
+	{ 'frequency' : 1, 'interference': 4, 'grade' : 2},
+	{ 'frequency' : 2, 'interference': 3, 'grade' : 2},
+	{ 'frequency' : 2, 'interference': 4, 'grade' : 2},
+	{ 'frequency' : 3, 'interference': 2, 'grade' : 2},
+	{ 'frequency' : 4, 'interference': 2, 'grade' : 2},
+	{ 'frequency' : 3, 'interference': 3, 'grade' : 3},
+	{ 'frequency' : 3, 'interference': 4, 'grade' : 3},
+	{ 'frequency' : 4, 'interference': 3, 'grade' : 3},
+	{ 'frequency' : 4, 'interference': 4, 'grade' : 3},
+] %}
+
+
+{% set matchingRow = tbl|filter(item => item.frequency == val1 and item.interference == val2)|last %}
+
+{% if matchingRow %}
+  {% set grade = matchingRow.grade %}
+{% elseif val1 is not empty %}
+  {% set grade = 0 %}
+{% else %}  
+  {% set grade = '' %}
+{% endif %}
+
+{{grade}}
+```
