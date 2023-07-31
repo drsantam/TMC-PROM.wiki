@@ -235,7 +235,7 @@ PROCTCAE composite grades are calculated using a very different manner. Essentia
 {{grade}}
 
 ```
-* To walk through the code. The first set of instructions assigns the frequency, severity and interference scores to the freq, sev and int objects. 
+* To walk through the code. The first set of instructions assigns the frequency, severity and interference scores to the val1, val2 and val3 objects. Note that choice of the name is deliberate to reduce the need to modify the last bit of the ifelse loop in the code for other calculation scenarios (see below for example).
 * Next a lookup array is initialised with values corresponding to [[Basch et al.|http://dx.doi.org/10.1177/1740774520975120]] (see Appendix for the values). 
 * Finally, we create a matchingRow array which has the last value from the lookup table (called tbl). 
 * We pass through a if else statement which checks if the matchingRow array exists and if does then sets the grade to the value obtained from the grade row in the lookup table. if not it checks if the frequency value is filled. Note that this is a start of the branching logic for display of the two subsequent questions in PROCTCAE. Hence if this is 0 grade is set at 0. Finally if both conditions are not met, then it returns a blank value. 
