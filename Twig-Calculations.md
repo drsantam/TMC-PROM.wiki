@@ -109,7 +109,7 @@ The logic is self explanatory and as compared to the symptom scale we basically 
 
 ## PROCTCAE Composite Grade Calcuation
 
-PROCTCAE composite grades are calculated using a very different manner. Essentially grade scores are assigned based on the frequency, severity and interference items. The scoring algorithm is described by Basch et al. As this is not a computation but more of a lookup of a value an array based lookup can be done. Note that this would NOT be an efficient way to implement this in a large installation where several hundreds of patients are filling PROCTCAE questionnaires. In that case a custom module would be a more efficient solution. However for our purposes the following computed twig code will lookup the composite grade. In the example below, we will show the composite grade for the Pain in the Abdominal Area PROCTCAE term. 
+PROCTCAE composite grades are calculated using a very different manner. Essentially grade scores are assigned based on the frequency, severity and interference items. The scoring algorithm is described by [[Basch _et al._, 2019||http://dx.doi.org/10.1177/1740774520975120]]. As this is not a computation but more of a lookup of a value an array based lookup can be done. Note that this would NOT be an efficient way to implement this in a large installation where several hundreds of patients are filling PROCTCAE questionnaires. In that case a custom module would be a more efficient solution. However for our purposes the following computed twig code will lookup the composite grade. In the example below, we will show the composite grade for the **Pain in the Abdominal Area PROCTCAE term**. 
 
 ```
 {% set freq = data.proctcae_abdominal_pain_frequency %}
@@ -231,7 +231,7 @@ PROCTCAE composite grades are calculated using a very different manner. Essentia
 {% endif %}
 ```
 * To walk through the code. The first set of instructions assigns the frequency, severity and interference scores to the freq, sev and int objects. 
-* Next a lookup array is initialised with values corresponding to [[Basch et al.|(http://dx.doi.org/10.1177/1740774520975120)]] (see Appendix for the values). 
+* Next a lookup array is initialised with values corresponding to [[Basch et al.|http://dx.doi.org/10.1177/1740774520975120]] (see Appendix for the values). 
 * Finally, we create a matchingRow array which has the last value from the lookup table (called tbl). 
 * We pass through a if else statement which checks if the matchingRow array exists and if does then sets the grade to the value obtained from the grade row in the lookup table. If not then it returns Not Found. 
 
