@@ -37,5 +37,6 @@
   - [[Create a New User Account]]
   - [[Display Questionnaires Available|View-Configuration-Questionnaire]]
   - [[Twig Calculations]]
+  - [[Change Numeric Values to 2 Decimal Places]]
 
 
