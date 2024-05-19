@@ -43,32 +43,36 @@ One of the issues with PRO questionnaires is that questions may not be answered.
 Example for CX24 Symptom Experience Score. 
 
 ```
-{% set scores = [data.cx24_q31, data.cx24_q32, data.cx24_q33, data.cx24_q34, data.cx24_q35, data.cx24_q36, data.cx24_q37, data.cx24_q39, data.cx24_q41, data.cx24_q42, data.cx24_q43] %} 
+{# Set an item range for the answers as per EORTC. For 4 point liekert responses item range is 3 (4 - 1 = 3). For 6 point this will be 5. #}
+{% set item_range = 3 %}
 {# Initialize an array with scores from the questionnaires #}
-{% set scores = scores | filter(v => v is not empty) %}
+{% set scores = [data.cx24_q31, data.cx24_q32, data.cx24_q33, data.cx24_q34, data.cx24_q35, data.cx24_q36, data.cx24_q37, data.cx24_q39, data.cx24_q41, data.cx24_q42, data.cx24_q43] %} 
 {# Filter out values which were not answered #}
-{% set answered = scores|length %}
+{% set scores = scores | filter(v => v is not empty) %}
 {# Obtain the number of responses to the questions #}
-
-{% if answered > 0 %}
+{% set answered = scores|length %}
 {# This if statement prevents divison by 0 error if none of the questions were answered #}
-{% set raw_score = scores|reduce((carry,v) => carry+v) %}
+{% if answered > 0 %}
 {# Calculate sum of the values in the array #}
-{% set raw_score = raw_score/answered  %}
+{% set raw_score = scores|reduce((carry,v) => carry+v) %}
 {# Calculate the average raw score by dividing by the number of questions answered #}
-{% set score = ((raw_score-1)/3)*100  %}
+{% set raw_score = raw_score/answered  %}
 {# Scale the raw score as per the EORTC rules. Note that the formula differs from symptom and functional scores #}
+{% set score = ((raw_score-1)/item_range)*100  %}
+{# round of value to 2 digits #}
+{% set score = score|number_format(2, '.', ',')%}
+{# start the else statement for empty array #}
 {% else %} 
 {# Ensure that value is set to a empty value if none of the questions were answered #}
 {% set score = '' %} 
 {# End the if else statement #}
 {% endif %}
-{# Display the resultant calculated score #}
+{# Display the resultant calculated score rounded off to 2 digits#}
 {{score}}
 
 ```
-
-* The first line of the statement is  setting up an array called `scores`. 
+* In the first line we define the item range for the scale. For scales where questions have a liekert response ranging between 1 to 4 the range is 3 (4 - 1 = 3).
+* The second line of the statement is  setting up an array called `scores`. 
 * After that we initialise an empty array of numbers called `full_scores`.
 * The next step is populating the array called `full_scores` which is will store the values from the `scores` array which are **NOT empty**. This is done using a for loop i.e. iterate over each value of the array called `scores` and keep only those which are non empty. 
 * Once this new `full_scores` array is created we will calculate the **average** of the `full_scores` to get the `raw_score`. Note that this calculation will only be done if the number of values in the `full_scores` array is more than 0 (i.e. at least one value is present). Else it will throw a divide by 0 error. 
