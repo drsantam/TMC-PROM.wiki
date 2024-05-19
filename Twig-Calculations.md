@@ -73,11 +73,11 @@ Example for CX24 Symptom Experience Score.
 ```
 * In the first line we define the item range for the scale. For scales where questions have a liekert response ranging between 1 to 4 the range is 3 (4 - 1 = 3).
 * The second line of the statement is  setting up an array called `scores`. 
-* After that we initialise an empty array of numbers called `full_scores`.
-* The next step is populating the array called `full_scores` which is will store the values from the `scores` array which are **NOT empty**. This is done using a for loop i.e. iterate over each value of the array called `scores` and keep only those which are non empty. 
-* Once this new `full_scores` array is created we will calculate the **average** of the `full_scores` to get the `raw_score`. Note that this calculation will only be done if the number of values in the `full_scores` array is more than 0 (i.e. at least one value is present). Else it will throw a divide by 0 error. 
-* Next the `raw score` is transformed into a `score` ranging between 0 - 100. Basically it is `((raw_score-1)/range)*100` where range is the difference between the highest and lowest values in the response option. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
-* Finally we have a condition that if there are no items in the `full_scores` array i.e. all answers are missing then the `score` will be blank.  
+* We then remove the values in the array which are empty i.e. not answered. 
+* We calculate the number of items in the resulting array. 
+* Once this new `raw_score` array is created we will calculate the **average** of the `scores` to get the `raw_score`. Note that this calculation will only be done if the number of values in the `full_scores` array is more than 0 (i.e. at least one value is present). Else it will throw a divide by 0 error. 
+* Next the `raw score` is transformed into a `score` ranging between 0 - 100. Basically it is `((raw_score-1)/range)*100` where range is the difference between the highest and lowest values in the response option as this is a symptom scale. Calculation for functional scales will be different as indicated below. In these two questions, for example the range is 3 as the highest value for the response option is 4 and lowest is 1. 
+* Finally we have a condition that if there are no items in the `scores` array i.e. all answers are missing then the `score` will be blank.  
 
 The diagram of the code is shown below:
 
