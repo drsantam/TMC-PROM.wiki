@@ -40,23 +40,31 @@ One of the issues with PRO questionnaires is that questions may not be answered.
 ```
 ## EORTC Symptom Score calculation
 
-Example for CX24 Pain Experience Score. 
+Example for CX24 Symptom Experience Score. 
 
 ```
 {% set scores = [data.cx24_q31, data.cx24_q32, data.cx24_q33, data.cx24_q34, data.cx24_q35, data.cx24_q36, data.cx24_q37, data.cx24_q39, data.cx24_q41, data.cx24_q42, data.cx24_q43] %} 
-{% set full_scores = [] %} 
-{% for v in scores|filter(v => v is not empty) -%} 
-{% set full_scores = full_scores|merge([v]) %} 
-{% endfor %}
-{% if full_scores|length > 0 %} 
-{% set raw_score = full_scores|reduce((carry,v) => carry+v) %} 
-{% set raw_score = raw_score/(full_scores|length)  %}
+{# Initialize an array with scores from the questionnaires #}
+{% set scores = scores | filter(v => v is not empty) %}
+{# Filter out values which were not answered #}
+{% set answered = scores|length %}
+{# Obtain the number of responses to the questions #}
+
+{% if answered > 0 %}
+{# This if statement prevents divison by 0 error if none of the questions were answered #}
+{% set raw_score = scores|reduce((carry,v) => carry+v) %}
+{# Calculate sum of the values in the array #}
+{% set raw_score = raw_score/answered  %}
+{# Calculate the average raw score by dividing by the number of questions answered #}
 {% set score = ((raw_score-1)/3)*100  %}
-{{score}}  
+{# Scale the raw score as per the EORTC rules. Note that the formula differs from symptom and functional scores #}
 {% else %} 
+{# Ensure that value is set to a empty value if none of the questions were answered #}
 {% set score = '' %} 
-{{ score }} 
+{# End the if else statement #}
 {% endif %}
+{# Display the resultant calculated score #}
+{{score}}
 
 ```
 
